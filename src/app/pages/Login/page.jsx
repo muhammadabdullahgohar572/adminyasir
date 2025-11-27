@@ -96,7 +96,7 @@ const Login = () => {
         <p className="mt-5 text-center text-gray-700 text-sm">
           Don't have an account?{" "}
           <Link
-            href="../../Page/Signup"
+            href="/pages/Signup"
             className="text-orange-600 font-semibold hover:underline"
           >
             Create Account
